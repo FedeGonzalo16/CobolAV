@@ -1,0 +1,13 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. FECHA.
+
+       ENVIRONMENT DIVISION.
+
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01 FECHA-HOY      PIC 9(8). *> Formato: AAAAMMDD
+
+       PROCEDURE DIVISION.
+           ACCEPT FECHA-HOY FROM DATE YYYYMMDD.
+           DISPLAY "La fecha actual es: " FECHA-HOY.
+           STOP RUN.

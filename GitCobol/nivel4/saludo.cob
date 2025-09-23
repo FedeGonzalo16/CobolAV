@@ -1,0 +1,12 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. SALUDO.
+
+       DATA DIVISION.
+       LINKAGE SECTION.
+       01 NOMBRE PIC X(15).
+
+       PROCEDURE DIVISION USING NOMBRE.
+           DISPLAY "Saludos ", NOMBRE
+       EXIT PROGRAM.
+
+       
