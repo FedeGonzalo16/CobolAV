@@ -1,0 +1,1 @@
+Este repositorio contiene mis prácticas iniciales en COBOL, organizadas en distintos subniveles que incrementan gradualmente su complejidad. El objetivo es documentar mi proceso de aprendizaje, desde ejercicios básicos hasta la resolución de problemas más avanzados, consolidando conceptos fundamentales del lenguaje y su aplicación en entornos mainframe.
